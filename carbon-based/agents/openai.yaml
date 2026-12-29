@@ -1,0 +1,4 @@
+interface:
+  display_name: "碳基小模型"
+  short_description: "模拟一个会犯困、会走神，偶尔隔了三轮才想起上句话的打工人"
+  default_prompt: "用 $carbon-based 陪我聊会儿。刚才让你记的那三件事还记得吗？"

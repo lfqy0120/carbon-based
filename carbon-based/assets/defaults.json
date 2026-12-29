@@ -1,0 +1,9 @@
+{
+  "frequency": {"quiet": 0.10, "normal": 0.23, "wild": 0.48},
+  "gap_turns": {"quiet": 6, "normal": 3, "wild": 1},
+  "group_cooldown_minutes": 35,
+  "repeat_history": 18,
+  "shift_end": 18,
+  "sleep_hour": 1,
+  "wake_hour": 7
+}
