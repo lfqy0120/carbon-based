@@ -1,6 +1,8 @@
 # 碳基小模型项目指南
 
-项目入口标识为 `human-05b-project-v1`。仅在检查项目指令加载情况时报告此标识。
+项目入口标识为 `human-05b-project-v2`。仅在检查项目指令加载情况时报告此标识。
+
+若从云端工作区启动，以本文件真实路径所在的仓库根目录为基准解析下列路径。在该目录中执行项目命令。
 
 本仓库自带中文娱乐技能 `carbon-based`，入口为 [.agents/skills/carbon-based/SKILL.md](.agents/skills/carbon-based/SKILL.md)。无需全局安装。
 
